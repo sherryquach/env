@@ -38,7 +38,7 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "sales_category",
+            "fieldName": "'sales_category'",
             "fieldType": "java.lang.String",
             "ntz": false
           },

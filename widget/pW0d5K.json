@@ -133,12 +133,14 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "location_name",
-            "fieldType": "java.lang.String"
+            "fieldName": "'location_name'",
+            "fieldType": "java.lang.String",
+            "ntz": false
           },
           {
             "fieldName": "total_sales",
-            "fieldType": "java.lang.Double"
+            "fieldType": "java.lang.Double",
+            "ntz": false
           }
         ]
       },

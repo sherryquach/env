@@ -184,7 +184,7 @@
           },
           {
             "fieldName": "total_sales",
-            "fieldType": "java.lang.Double",
+            "fieldType": "java.lang.String",
             "ntz": false
           }
         ]

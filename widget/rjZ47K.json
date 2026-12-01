@@ -128,27 +128,27 @@
       "jsonConfig": {
         "fields": [
           {
-            "fieldName": "datetime",
-            "fieldType": "java.util.Date",
-            "ntz": false
-          },
-          {
-            "fieldName": "line_total",
-            "fieldType": "java.lang.Double",
-            "ntz": false
-          },
-          {
-            "fieldName": "location_name",
+            "fieldName": "'datetime'",
             "fieldType": "java.lang.String",
             "ntz": false
           },
           {
-            "fieldName": "quantity",
-            "fieldType": "java.lang.Integer",
+            "fieldName": "'line_total'",
+            "fieldType": "java.lang.String",
             "ntz": false
           },
           {
-            "fieldName": "sales_category",
+            "fieldName": "'location_name'",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "'quantity'",
+            "fieldType": "java.lang.String",
+            "ntz": false
+          },
+          {
+            "fieldName": "'sales_category'",
             "fieldType": "java.lang.String",
             "ntz": false
           },
